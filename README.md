@@ -67,3 +67,7 @@ src/
 │   └── hooks/, utils/
 └── shared/            # types shared by main and renderer
 ```
+
+## License
+
+[MIT](LICENSE)
